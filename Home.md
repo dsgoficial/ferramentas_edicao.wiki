@@ -12,8 +12,8 @@ A versão mínima do QGIS recomendada é a 3.12.
 
 [[Pré-requisitos para carta ortoimagem|Pré-requisitos para carta ortoimagem]]
 
-[JSON de descrição do produto|JSON de descrição do produto]]
+[[JSON de descrição do produto|JSON de descrição do produto]]
 
-[QPT de créditos|QPT de créditos]]
+[[QPT de créditos|QPT de créditos]]
 
 [[Utilização do plugin|Utilização do plugin]]
