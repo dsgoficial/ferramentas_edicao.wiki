@@ -8,6 +8,3 @@
 3- Renoamer a pasta plugin_edicao-master que está dentro da pasta extraída para plugin_edicao  
 4- Copiar a pasta plugin_edicao para a pasta de plugins do QGIS (...QGIS3/profiles/default/python/plugins)  
 5- Habilitar o plugin no QGIS  
-
-## Instalação via Gerenciador de Plugins do QGIS
-A ser disponibilizado
