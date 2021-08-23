@@ -31,11 +31,9 @@ Datum Vertical | datum_vertical | Ex: Imbituba - Santa Catarina
 Origem dos dados altimétricos | origem_dados_altimetricos | Ex: Cartas topográficas na escala 1:50.000
 
 
-
-
 Exemplo de preenchimento do JSON de descrição do produto:
 
-```
+```json
 {
     "inom": "SF-22-Y-C-I-1-NE",
     "nome": "MI-2753-1-NE",
