@@ -1,4 +1,4 @@
-O plugin de edição possui uma interface bastante dimples, similar à mostrada na foto a seguir:
+O plugin de edição possui uma interface bastante simples, similar à mostrada na foto a seguir:
 
 ![img da interface](https://raw.githubusercontent.com/wiki/1cgeo/plugin_edicao/img/interface.png)
 
@@ -8,4 +8,6 @@ No campo *Selecione os arquivos de configuração dos produtos*, o usuário deve
 
 No terceiro campo, *Selecione a pasta para exportação dos arquivos*, o usuário deverá indicar a pasta na qual os arquivos exportados serão salvos.
 
-O último campo, *Configurações de exportação*, definirá os formatos de arquivos gerados no processo de exportação. Por default, o plugin sempre exportará um arquivo no formato pdf. Caso a opção *Exportar Geotiff* seja selecionada, o plugin exportará um arquivo pdf e um arquivo geotiff.
+O último campo, *Configurações de exportação*, definirá os formatos de arquivos gerados no processo de exportação. Por default, o plugin sempre exportará um arquivo no formato pdf. Caso a opção *Exportar Geotiff* seja selecionada, o plugin exportará um arquivo PDF e um arquivo Geotiff.
+
+O arquivo Geotiff por padrão possui EPSG:4674, compressão JPEG e interpretação YCbCr.
