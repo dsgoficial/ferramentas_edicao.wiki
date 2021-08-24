@@ -1,8 +1,8 @@
-## Modelagem
+# Modelagem
 
-## Metodologia de aquisição
+# Metodologia de aquisição
 
-## JSON de descrição do produto
+# JSON de descrição do produto
 
 Para cada produto a ser exportado é necessário a descrição de suas propriedades utilizando o JSON padronizado nesta seção.
 
@@ -18,7 +18,6 @@ Atributo | Atributo no JSON | Características / Exemplos
 **Centro da carta** | *center* | Atributo opcional. Quando o *inom* não é indicado, este atributo deve ser utilizado para indicar a localização do produto. Possui dois atributos: longitude e latitude
 Latitude | latitude | Ex: 63.2
 Longitude | longitude | Ex: 1.2
-**Classes complementares** | **classes_complementares** | Atributo opcional. Lista com classes a serem mostradas na carta. As classes definidas aqui, junto com as classes obrigatórias, serão renderizadas na carta. Ex: ['elemnat_ponto_cotado_p','infra_pista_pouso_l']
 **Conexão do banco de dados** | **banco** | Definição da conexão com banco de dados. Possui atributos *servidor*, *porta*, *nome*
 Servidor | servidor | Servidor no formato de texto. Ex: "99.125.798.86"
 Porta | porta | Porta no formato de texto. Ex: "5432"
@@ -33,3 +32,78 @@ PEC Planimétrico | pec_planimetrico | Ex: A
 PEC Altimétrico | pec_altimetrico | Ex: A
 Datum Vertical | datum_vertical | Ex: Imbituba - Santa Catarina
 Origem dos dados altimétricos | origem_dados_altimetricos | Ex: Cartas topográficas na escala 1:50.000
+
+# Exemplo de preenchimento do JSON:
+
+```json
+{
+    "nome": "Serra do Arai",
+    "territorio_internacional": true,
+    "acesso_restrito": true,
+    "banco": {
+        "servidor": "99.785.456.15",
+        "porta": "5432",
+        "nome": "sisfron_edgv30pro_edicao"
+    },
+    "escala": 50000,
+    "center": {
+        "longitude": -63,
+        "latitude": 1
+    },
+    "fases": [
+        {
+            "nome": "Imageamento",
+            "executantes": [
+                {
+                    "nome": "INPE e CAST",
+                    "ano": "2020"
+                }
+            ]
+        },
+        {
+            "nome": "Processamento Digital de Imagens",
+            "executantes": [
+                {
+                    "nome": "Diretoria de Serviço Geográfico - 1º CGEO",
+                    "ano": "2021"
+                }
+            ]
+        },
+        {
+            "nome": "Aquisição Vetorial",
+            "executantes": [
+                {
+                    "nome": "Diretoria de Serviço Geográfico - 1º CGEO",
+                    "ano": "2021"
+                }
+            ]
+        },
+        {
+            "nome": "Validação",
+            "executantes": [
+                {
+                    "nome": "Diretoria de Serviço Geográfico - 1º CGEO",
+                    "ano": "2021"
+                }
+            ]
+        },
+        {
+            "nome": "Edição",
+            "executantes": [
+                {
+                    "nome": "Diretoria de Serviço Geográfico - 1º CGEO",
+                    "ano": "2021"
+                }
+            ]
+        }
+    ],
+    "info_tecnica": {
+        "pec_planimetrico": "A",
+        "pec_altimetrico": "A",
+        "origem_dados_altimetricos": "GLO-30 com correção do efeito do dossel vegetativo",
+        "dados_terceiros":[
+            "Modelo geoidal: EGM2008 - ICGEM"
+        ]
+    }
+}
+

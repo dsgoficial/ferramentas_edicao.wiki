@@ -1,10 +1,10 @@
-## Modelagem
+# Modelagem
 
 A modelagem EDGV 3.0 Orto deve ser utilizada na construção dos vetores. Esta modelagem é uma variação da EDGV 3.0 Pro considerando somente as classes e atributos necessários para construção da carta ortoimagem.
 
 A modelagem está disponível no [github de modelagens](https://github.com/dsgoficial/modelagens/tree/master/edgv_300_orto) da DSG.
 
-## Metodologia de aquisição
+# Metodologia de aquisição
 
 Elemento | Classe | Geometria | Descrição do elemento 
 | ------ | ------ | ------ | ------ |
@@ -28,7 +28,7 @@ Limites legais | llp_limite_legal | Linha e Área | Limites internacionais e est
 Limites especiais | llp_limite_especial | Linha e Área | Limites de área militar (campos de instrução), terra indígena (FUNAI), e reserva ambiental (IBAMA). Tanto a área quanto a linha devem ser adquiridos
 Áreas não mapeadas | aux_area_nao_mapeada_a | Área | Polígonos que representam área fora do Brasil ou regiões no Brasil sem cobertura de imagem
 
-## JSON de descrição do produto
+# JSON de descrição do produto
 
 Para cada produto a ser exportado é necessário a descrição de suas propriedades utilizando o JSON padronizado nesta seção.
 
@@ -39,17 +39,17 @@ Atributo | Atributo no JSON | Características / Exemplos
 **Cabeçalho** | cabecalho | Atributo opcional. Caminho do arquivo no formato qpt que é inserido na parte superior esquerda da carta. Verificar [exemplo](https://github.com/1cgeo/plugin_edicao/blob/master/map_generator/produtos/common/header.qpt)
 **Créditos** | projeto | Atributo opcional. Caminho do arquivo no formato qpt que é inserido na parte inferior esquerda da carta. Verificar [exemplo](https://github.com/1cgeo/plugin_edicao/blob/master/map_generator/produtos/common/creditsDSG.qpt)
 **Acesso à informação** | acesso_informacao | Atributo opcional. Caminho do arquivo no formato qpt que é inserido na parte inferior direita da carta. Verificar [exemplo](https://github.com/1cgeo/plugin_edicao/blob/master/map_generator/produtos/common/bdgexAcessInfo.qpt)
-**Território internacional** | **territorio_internacional** | Define se o produto engloba alguma área internacional. Valores possíveis: *true* ou *false*
-**Acesso restrito** | **acesso_restrito** | Define se o produto é de acesso restrito. Valores possíveis: *true* ou *false*
+**Território internacional** | **territorio_internacional** | Atributo opcional. Define se o produto engloba alguma área internacional. Valores possíveis: *true* ou *false*
+**Acesso restrito** | **acesso_restrito** | Atributo opcional. Define se o produto é de acesso restrito. Valores possíveis: *true* ou *false*
 **Escala** | **escala** | Atributo opcional. Quando o *inom* não é indicado, este atributo deve ser utilizado para indicar a escala do produto. Valores possíveis: 25000, 50000, 100000, 250000
 **Centro da carta** | *center* | Atributo opcional. Quando o *inom* não é indicado, este atributo deve ser utilizado para indicar a localização do produto. Possui dois atributos: longitude e latitude
-Latitude | latitude | Ex: 63.2
-Longitude | longitude | Ex: 1.2
-**Classes complementares** | **classes_complementares** | Atributo opcional. Lista com classes a serem mostradas na carta. As classes definidas aqui, junto com as classes obrigatórias, serão renderizadas na carta. Ex: ['elemnat_ponto_cotado_p','infra_pista_pouso_l']
+Latitude | latitude | Latitude, em graus decimais, da coordenada do centro da carta. Ex: 1.5
+Longitude | longitude | Longitude, em graus decimais, da coordenada do centro da carta. Ex: -63.2
+**Classes complementares** | **classes_complementares** | Atributo opcional. Lista com classes a serem mostradas na carta. As classes definidas aqui, junto com as classes obrigatórias, serão renderizadas na carta. Possíveis valores: disponíveis [aqui](https://github.com/1cgeo/plugin_edicao/blob/master/map_generator/config/managerConfig.py#L14). Ex: ['elemnat_ponto_cotado_p','infra_pista_pouso_l']
 **Imagens utilizadas** | **imagens** | Lista com as imagens utilizadas. Possui atributos *caminho_imagem*, *caminho_estilo* e *epsg*
-Caminho da imagem | caminho_imagem | Ex: E:\\carta_ortoimagem\\imagem.tiff
+Caminho da imagem | caminho_imagem | Caminho absoluto da imagem. Ex: E:\\carta_ortoimagem\\imagem.tiff
 Caminho do estilo | caminho_estilo | Atributo opcional que define o caminho para o estilo da imagem em QML. Ex: E:\\carta_ortoimagem\\estilo_imagem.qml
-EPSG da imagem | epsg | Ex: 4326
+EPSG da imagem | epsg | Número que define o EPSG. Ex: 4326
 **Conexão do banco de dados** | **banco** | Definição da conexão com banco de dados. Possui atributos *servidor*, *porta*, *nome*
 Servidor | servidor | Servidor no formato de texto. Ex: "99.125.798.86"
 Porta | porta | Porta no formato de texto. Ex: "5432"
@@ -72,7 +72,7 @@ PEC Altimétrico | pec_altimetrico | Ex: A
 Datum Vertical | datum_vertical | Ex: Imbituba - Santa Catarina
 Origem dos dados altimétricos | origem_dados_altimetricos | Ex: Cartas topográficas na escala 1:50.000
 
-## Exemplo de preenchimento do JSON:
+# Exemplo de preenchimento do JSON:
 
 ```json
 {
