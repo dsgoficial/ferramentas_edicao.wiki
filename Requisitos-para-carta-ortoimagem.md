@@ -24,7 +24,7 @@ Rios e Canais | elemnat_trecho_drenagem | Linha | Somente trechos com nome
 
 Elemento | Classe | Geometria | Descrição do elemento 
 | ------ | ------ | ------ | ------ |
-Curvas de Nível | elemnat_curva_nivel | Linha | Todas as curvas exceto auxiliar. Mesma equidistância prevista para carta topográfica
+Curvas de Nível | elemnat_curva_nivel | Linha | Mesma equidistância prevista para carta topográfica
 Pontos cotados | elemnat_ponto_cotado | Ponto | Pontos cotados conforme regras para cartas topográficas
 Aglomerados rurais | llp_aglomerado_rural | Ponto | Conforme regras para carta topográfica
 Nomes locais | llp_nome_local | Ponto | Conforme regras para carta topográfica
