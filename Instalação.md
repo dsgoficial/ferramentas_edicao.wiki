@@ -6,6 +6,6 @@
 ## Instalação via GitHub
 1- Baixar o arquivo .zip do repositório  
 2- Extrair o conteúdo do arquivo  
-3- Renoamer a pasta plugin_edicao-master que está dentro da pasta extraída para plugin_edicao  
+3- Renomear a pasta plugin_edicao-master que está dentro da pasta extraída para plugin_edicao  
 4- Copiar a pasta plugin_edicao para a pasta de plugins do QGIS (...QGIS3/profiles/default/python/plugins)  
 5- Habilitar o plugin no QGIS  
