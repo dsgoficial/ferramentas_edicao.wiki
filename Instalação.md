@@ -1,6 +1,6 @@
 ## Requisitos
 - QGIS: Versão 3.20 ou superior
-- Plugin Gerador de Grid: https://github.com/5cgeo/gridGenerator
+- Plugin Gerador de Grid: https://github.com/5cgeo/gridGenerator  (utilizar branch 3.20+)
 - Instalação da fonte [Noto Sans Condensed Light](https://github.com/googlefonts/noto-fonts/blob/main/hinted/ttf/NotoSans/NotoSans-CondensedLight.ttf)
 
 ## Instalação via GitHub
