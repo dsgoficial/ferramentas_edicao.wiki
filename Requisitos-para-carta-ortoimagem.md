@@ -101,6 +101,12 @@ llp_area_pub_militar_a | Rótulo é apresentado no carta principal e pode també
 llp_terra_indigena_a | Rótulo é apresentado no carta principal e pode também ser apresentado na carta mini utilizando o atributo *rotular_carta_mini*
 llp_unidade_conservacao_a | Rótulo é apresentado no carta principal e pode também ser apresentado na carta mini utilizando o atributo *rotular_carta_mini*
 
+## Processo de edição
+
+O plugin de edição tem como finalidade exportar o produto carta ortoimagem em PDF/Geotiff utilizando o JSON de configuração. Para isso é necessário que o produto já esteja editado, ou seja, o posicionamento do textos e símbolos e o processo de generalização cartográfica de modo a otimizar a legibilidade já deve ter sido realizado. 
+
+Os atributos adicionais da EDGV 3.0 Orto permite que seja realizada uma edição manual ou automática da carta ortoimagem.
+
 # JSON de descrição do produto
 
 Para cada produto a ser exportado é necessário a descrição de suas propriedades utilizando o JSON padronizado nesta seção.
