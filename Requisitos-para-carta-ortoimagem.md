@@ -14,7 +14,7 @@ Capitais, Cidades e Vilas | llp_localidade | Ponto | Conforme regras para carta 
 Rodovias | infra_via_deslocamento | Linha | Somente vias estaduais e federais
 Identificador trecho rodoviário | edicao_identificador_trecho_rod | Ponto | Somente vias estaduais e federais
 Ferrovias | infra_ferrovia | Linha | Todas as ferrovias
-Lagos, represas, baías, oceano | cobter_massa_dagua | Área | Somente elementos com nome, e este distinto do nome do trecho de drenagem
+Lagos, represas, baías, oceano | cobter_massa_dagua | Área | Somente elementos com nome
 Rios e Canais representáveis em escala | cobter_massa_dagua | Área | Somente elementos com nome, e este distinto do nome do trecho de drenagem
 Rios e Canais | elemnat_trecho_drenagem | Linha | Somente trechos com nome
 Áreas sem dados | aux_area_sem_dados | Área | Polígonos que representam área fora do Brasil ou regiões no Brasil sem cobertura de imagem
@@ -45,7 +45,7 @@ Unidade de conservação | llp_unidade_conservacao | Linha e Área | Unidades de
 
 ## Utilização da EDGV 3.0 Orto
 
-- **texto_edicao**: Atributo que é utilizado para definir o texto que será apresentado como rótulo
+- **texto_edicao**: Atributo que é utilizado para definir o texto que será apresentado como rótulo.
 - **label_x** e **label_y**: Atributo que permite modificar a posição do rótulo utilizando as ferramentas nativas do QGIS
 - **justificativa_txt**: Atributo que permite definir a justificativa do rótulo. Valores possíveis: *esquerda*, *centro* e *direita*
 - **visivel**: Atributo que indica se a feição e seu rótulo é visível ou não na carta principal.
@@ -64,7 +64,7 @@ Classe | Observação
 | ------ | ------ |
 edicao_texto_generico_p | Classe utilizada para inserir textos de forma manual. Possui diversos atributos que permite modificar as configurações de rótulo. Apresentado na carta principal ou na carta mini conforme o aributo *carta_simbolizacao*
 edicao_texto_generico_l | Classe utilizada para inserir textos de forma manual. Possui diversos atributos que permite modificar as configurações de rótulo. Apresentado na carta principal ou na carta mini conforme o aributo *carta_simbolizacao*
-constr_extracao_mineral_p | Não é apresentada na mini carta
+constr_extracao_mineral_p | Não é apresentada na mini carta.
 constr_extracao_mineral_a | Não é apresentada na mini carta
 edicao_identificador_trecho_rod_p | Apresentado na carta principal ou na carta mini conforme o aributo *carta_simbolizacao*
 edicao_simb_torre_energia_p | Não é apresentada na mini carta
