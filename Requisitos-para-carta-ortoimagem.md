@@ -107,6 +107,9 @@ O plugin de edição tem como finalidade exportar o produto carta ortoimagem em 
 
 Os atributos adicionais da EDGV 3.0 Orto permite que seja realizada uma edição manual ou automática da carta ortoimagem.
 
+_**O plugin de edição deve ser utilizado em um projeto em branco.**_
+
+
 # JSON de descrição do produto
 
 Para cada produto a ser exportado é necessário a descrição de suas propriedades utilizando o JSON padronizado nesta seção.
