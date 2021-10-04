@@ -45,7 +45,7 @@ Unidade de conservação | llp_unidade_conservacao | Linha e Área | Unidades de
 
 ## Utilização da EDGV 3.0 Orto
 
-- **texto_edicao**: Atributo que é utilizado para definir o texto que será apresentado como rótulo.
+- **texto_edicao**: Atributo que é utilizado para definir o texto que será apresentado como rótulo. Pode ser utilizado o caractere *|* para realizar uma quebra de linha.
 - **label_x** e **label_y**: Atributo que permite modificar a posição do rótulo utilizando as ferramentas nativas do QGIS
 - **justificativa_txt**: Atributo que permite definir a justificativa do rótulo. Valores possíveis: *esquerda*, *centro* e *direita*
 - **visivel**: Atributo que indica se a feição e seu rótulo é visível ou não na carta principal.
