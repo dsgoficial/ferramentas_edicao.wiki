@@ -14,4 +14,15 @@ O último campo, *Configurações de exportação*, definirá os formatos de arq
 
 O arquivo Geotiff por padrão possui EPSG:4674, compressão JPEG e interpretação YCbCr.
 
+# *Processing*
+
+O *plugin* conta com ferramenta disponibilizada como *processing*, que pode ser acessada através da aba da **Caixa de Ferramentas de processamento** no QGIS. 
+
+## Configurar para o preparo de edição
+Parâmetros:
+- Tipo da carta (Carta Ortoimagem ou Carta Topográfica)
+- Modo (Carta Principal ou Carta Mini)
+
+Baseado no tipo e no modo escolhido, o algoritmo remove as camadas não previstas, ordena camadas e aplica os estilos.
+
 # Uso por linha de comando
