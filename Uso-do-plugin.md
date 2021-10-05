@@ -26,3 +26,5 @@ Parâmetros:
 Baseado no tipo e no modo escolhido, o algoritmo remove as camadas não previstas, ordena camadas e aplica os estilos.
 
 # Uso por linha de comando
+
+Em desenvolvimento.
