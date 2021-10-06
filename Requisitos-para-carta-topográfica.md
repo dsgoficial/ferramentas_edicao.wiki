@@ -8,30 +8,32 @@ Para cada produto a ser exportado é necessário a descrição de suas proprieda
 
 Atributo | Atributo no JSON | Características / Exemplos
 | ------ | ------ | ------ |
-**Índice de nomenclatura** | **inom** | Ex: SF-22-Y-C-I-1
-**Nome** | **nome** | Ex: Rio Laranjaí. Em caso de MI sem nome podemos utilizar seu MI: "MI-2753-1", por exemplo
-**Cabeçalho** | cabecalho | Atributo opcional. Caminho do arquivo no formato qpt que é inserido na parte superior esquerda da carta. Verificar [exemplo](https://github.com/1cgeo/plugin_edicao/blob/master/map_generator/produtos/common/header.qpt)
-**Créditos** | projeto | Atributo opcional. Caminho do arquivo no formato qpt que é inserido na parte inferior esquerda da carta. Verificar [exemplo](https://github.com/1cgeo/plugin_edicao/blob/master/map_generator/produtos/common/creditsDSG.qpt)
-**Território internacional** | **territorio_internacional** | Define se o produto engloba alguma área internacional. Valores possíveis: *true* ou *false*
-**Acesso restrito** | **acesso_restrito** | Define se o produto é de acesso restrito. Valores possíveis: *true* ou *false*
-**Escala** | **escala** | Atributo opcional. Quando o *inom* não é indicado, este atributo deve ser utilizado para indicar a escala do produto. Valores possíveis: 25000, 50000, 100000, 250000
-**Centro da carta** | *center* | Atributo opcional. Quando o *inom* não é indicado, este atributo deve ser utilizado para indicar a localização do produto. Possui dois atributos: longitude e latitude
-Latitude | latitude | Ex: 63.2
-Longitude | longitude | Ex: 1.2
-**Conexão do banco de dados** | **banco** | Definição da conexão com banco de dados. Possui atributos *servidor*, *porta*, *nome*
-Servidor | servidor | Servidor no formato de texto. Ex: "99.125.798.86"
-Porta | porta | Porta no formato de texto. Ex: "5432"
-Nome | nome | Nome do banco de dados
-**Descrição das fases** | **fases** | Lista com as informações sobre as fases de produção e respectivos executantes. Possui atributos *nome* e *executantes*
-Nome da fase | nome | Ex: Imageamento, Processamento Digital de Imagens, Aquisição Vetorial, Validação, Edição
-Executantes | executantes | Lista com os executantes de uma determinada fase. Possui atributos *nome* e *ano*
-Nome do executante | nome | Ex: Diretoria de Serviço Geográfico - 1º CGEO
-Ano de execução | ano | Ex: 2020
-**Informações técnicas do produto** | **info_tecnica** | Informações técnicas sobre o produto.Possui atributos *pec_planimetrico*, *pec_altimetrico*, *datum_vertical*, *origem_dados_altimetricos*
-PEC Planimétrico | pec_planimetrico | Ex: A
-PEC Altimétrico | pec_altimetrico | Ex: A
-Datum Vertical | datum_vertical | Ex: Imbituba - Santa Catarina
-Origem dos dados altimétricos | origem_dados_altimetricos | Ex: Cartas topográficas na escala 1:50.000
+Índice de nomenclatura | inom | Ex: SF-22-Y-C-I-1
+Escala | escala | Atributo opcional. Quando o *inom* não é indicado, este atributo deve ser utilizado para indicar a escala do produto. Valores possíveis: 25000, 50000, 100000, 250000
+Centro da carta | center | Atributo opcional. Quando o *inom* não é indicado, este atributo deve ser utilizado para indicar a localização do produto. Possui dois atributos: longitude e latitude
+Latitude | center/latitude | Latitude, em graus decimais, da coordenada do centro da carta. Ex: 1.5
+Longitude | center/longitude | Longitude, em graus decimais, da coordenada do centro da carta. Ex: -63.2
+Nome | nome | Ex: Rio Laranjaí. Em caso de MI sem nome podemos utilizar seu MI: "MI-2753-1", por exemplo
+Cabeçalho | cabecalho | Atributo opcional. Caminho do arquivo no formato qpt que é inserido na parte superior esquerda da carta. Verificar [exemplo](https://github.com/1cgeo/plugin_edicao/blob/master/map_generator/produtos/common/header.qpt)
+Créditos | projeto | Atributo opcional. Caminho do arquivo no formato qpt que é inserido na parte inferior esquerda da carta. Verificar [exemplo](https://github.com/1cgeo/plugin_edicao/blob/master/map_generator/produtos/common/creditsDSG.qpt)
+Território internacional | territorio_internacional | Define se o produto engloba alguma área internacional. Valores possíveis: *true* ou *false*
+Acesso restrito | acesso_restrito | Define se o produto é de acesso restrito. Valores possíveis: *true* ou *false*
+Conexão do banco de dados | banco | Definição da conexão com banco de dados. Possui atributos *servidor*, *porta*, *nome*
+Servidor | banco/servidor | Servidor no formato de texto. Ex: "99.125.798.86"
+Porta | banco/porta | Porta no formato de texto. Ex: "5432"
+Nome | banco/nome | Nome do banco de dados
+Descrição das fases | fases | Lista com as informações sobre as fases de produção e respectivos executantes. Possui atributos *nome* e *executantes*
+Nome da fase | fases/nome | Ex: Imageamento, Processamento Digital de Imagens, Aquisição Vetorial, Validação, Edição
+Executantes | fases/executantes | Lista com os executantes de uma determinada fase. Possui atributos *nome* e *ano*
+Nome do executante | fases/executantes/nome | Ex: Diretoria de Serviço Geográfico - 1º CGEO
+Ano de execução | fases/executantes/ano | Ex: 2020
+Informações técnicas do produto | info_tecnica | Informações técnicas sobre o produto.Possui atributos *pec_planimetrico*, *pec_altimetrico*, *datum_vertical*, *origem_dados_altimetricos*
+PEC Planimétrico | info_tecnica/pec_planimetrico | Ex: "A"
+PEC Altimétrico | info_tecnica/pec_altimetrico | Ex: "A"
+Datum Vertical | info_tecnica/datum_vertical | Ex: "Imbituba - Santa Catarina"
+Origem dos dados altimétricos | info_tecnica/origem_dados_altimetricos | Ex: "Cartas topográficas na escala 1:50.000"
+Dados de terceiros | info_tecnica/dados_terceiros | Dados de terceiros utilizados na construção do produto. Ex: ["Terras indígenas: FUNAI", "Unidades de conservação: IBAMA"]
+Observação sobre homologação | info_tecnica/observacao_homologacao | Atributo opcional. Define se a observação sobre os limites estarem sujeitos a homologação do órgão. Valores possíveis: *true* ou *false*. O valor padrão é *true*
 
 # Exemplo de preenchimento do JSON:
 
