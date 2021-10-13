@@ -244,3 +244,94 @@ Observação sobre homologação | info_tecnica/observacao_homologacao | Atribut
     }
 }
 ```
+# Exemplo de preenchimento do JSON com classes complementares:
+
+```json
+{
+    "inom": "SF-22-Y-C-I-1-NE",
+    "nome": "MI-2753-1-NE",
+    "imagens": [
+        {
+            "caminho_imagem": "E:\\ortoimagem\\495_mosaico_rgb.ecw",
+            "epsg": "4326"
+        }
+    ],
+    "banco": {
+        "servidor": "localhost",
+        "porta": "5432",
+        "nome": "cartaortoimagem_50k_31982_edgv3orto"
+    },
+    "fases": [
+        {
+            "nome": "Imageamento",
+            "executantes": [
+                {
+                    "nome": "DigitalGlobe, Inc.",
+                    "ano": "2016"
+                }
+            ]
+        },
+        {
+            "nome": "Processamento Digital de Imagens",
+            "executantes": [
+                {
+                    "nome": "Diretoria de Serviço Geográfico - 1º CGEO",
+                    "ano": "2020"
+                }
+            ]
+        },
+        {
+            "nome": "Aquisição Vetorial",
+            "executantes": [
+                {
+                    "nome": "Diretoria de Serviço Geográfico - 1º CGEO",
+                    "ano": "2020"
+                }
+            ]
+        },
+        {
+            "nome": "Validação",
+            "executantes": [
+                {
+                    "nome": "Diretoria de Serviço Geográfico - 1º CGEO",
+                    "ano": "2020"
+                }
+            ]
+        },
+        {
+            "nome": "Edição",
+            "executantes": [
+                {
+                    "nome": "Diretoria de Serviço Geográfico - 1º CGEO",
+                    "ano": "2020"
+                }
+            ]
+        }
+    ],
+    "sensores": [
+        {
+            "tipo": "Multiespectral",
+            "plataforma": "Orbital",
+            "nome": "WorldView-2",
+            "resolucao": "0,50 m",
+            "bandas": "5-3-2",
+            "nivel_produto": "Standard"
+        }
+    ],
+    "info_tecnica": {
+        "pec_planimetrico": "A",
+        "pec_altimetrico": "A",
+        "datum_vertical": "Imbituba - Santa Catarina",
+        "origem_dados_altimetricos": "GLO-30 com correção do efeito do dossel vegetativo",
+        "dados_terceiros":[
+            "Terras indígenas: FUNAI**",
+            "Unidades de conservação: IBAMA**",
+            "Modelo geoidal: MAPGEO2015 - IBGE"
+        ]
+    },
+    "classes_complementares": [
+      'elemnat_ponto_cotado_p',
+      'elemnat_curva_nivel_l'
+    ]
+}
+```
