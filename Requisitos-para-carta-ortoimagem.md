@@ -127,7 +127,7 @@ Créditos | projeto | Atributo opcional. Caminho do arquivo no formato qpt que �
 Acesso à informação | acesso_informacao | Atributo opcional. Caminho do arquivo no formato qpt que é inserido na parte inferior direita da carta. Verificar [exemplo](https://github.com/1cgeo/plugin_edicao/blob/master/map_generator/produtos/common/bdgexAcessInfo.qpt)
 Território internacional | territorio_internacional | Atributo opcional. Define se o produto engloba alguma área internacional. Valores possíveis: *true* ou *false*
 Acesso restrito | acesso_restrito | Atributo opcional. Define se o produto é de acesso restrito. Valores possíveis: *true* ou *false*
-Classes complementares | classes_complementares | Atributo opcional. Lista com classes a serem mostradas na carta. As classes definidas aqui, junto com as classes obrigatórias, serão renderizadas na carta. Ex: ['elemnat_ponto_cotado_p','infra_pista_pouso_l']
+Classes complementares | classes_complementares | Atributo opcional. Lista com classes a serem mostradas na carta. As classes definidas aqui, junto com as classes obrigatórias, serão renderizadas na carta. Ex: ["elemnat_ponto_cotado_p","infra_pista_pouso_l"]
 Imagens utilizadas | imagens | Lista com as imagens utilizadas. Possui atributos *caminho_imagem*, *caminho_estilo* e *epsg*
 Caminho da imagem | imagens/caminho_imagem | Caminho absoluto da imagem. Ex: E:\\carta_ortoimagem\\imagem.tiff
 Caminho do estilo | imagens/caminho_estilo | Atributo opcional que define o caminho para o estilo da imagem em QML. Ex: E:\\carta_ortoimagem\\estilo_imagem.qml
@@ -330,8 +330,8 @@ Observação sobre homologação | info_tecnica/observacao_homologacao | Atribut
         ]
     },
     "classes_complementares": [
-      'elemnat_ponto_cotado_p',
-      'elemnat_curva_nivel_l'
+      "elemnat_ponto_cotado_p",
+      "elemnat_curva_nivel_l"
     ]
 }
 ```
