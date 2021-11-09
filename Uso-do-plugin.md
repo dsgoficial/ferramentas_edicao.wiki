@@ -16,14 +16,70 @@ O arquivo Geotiff por padrão possui EPSG:4674, compressão JPEG e interpretaç�
 
 # *Processing*
 
-O *plugin* conta com ferramenta disponibilizada como *processing*, que pode ser acessada através da aba da **Caixa de Ferramentas de processamento** no QGIS. 
+O *plugin* conta com ferramenta disponibilizada como *processing*, que pode ser acessada através da aba da **Caixa de Ferramentas de processamento** no QGIS, dentro da qual tem-se 2 opções: **Edição**, onde se encontram as ferramentas principais e **Auxiliar**.
 
-## Configurar para o preparo de edição
+## Edição
+
+### Configurar para o preparo de edição
 Parâmetros:
 - Tipo da carta (Carta Ortoimagem ou Carta Topográfica)
 - Modo (Carta Principal ou Carta Mini)
 
-Baseado no tipo e no modo escolhido, o algoritmo remove as camadas não previstas, ordena camadas e aplica os estilos.
+Baseado no tipo e no modo escolhido, o algoritmo remove as camadas não previstas, ordena camadas e aplica os estilos. Se for escolhida uma moldura, 
+
+### Prepara carta ortoimagem
+Parâmetros:
+- Camadas
+- Escala
+- Moldura (opcional)
+
+Este processing realiza as seguintes ações de modo a automatizar o processo de edição de carta ortoimagem:
+
+- Preenche atributos default de edição, como _texto_edicao_, _tamanho_txt_, _justificativa_txt_, _espacamento_, _rotular_carta_mini_, _simbolizar_carta_mini_, _visivel_, _exibir_rotulo_aproximado_
+- Preenchimento do atributo _sobreposto_ em llp_area_pub_militar_l, llp_limite_legal_l, llp_terra_indigena_l, llp_unidade_conservacao_l
+- Criação do edicao_simb_torre_energia_p
+- Criação do edicao_identificador_trecho_rod_p
+
+### Definir cota mais alta por moldura
+Parâmetros:
+- Camada com ponto cotado
+- Campo indicando atributo de cota
+- Campo indicando atributo de cota mais alta
+- Moldura
+
+
+### Mescla rios
+Parâmetros:
+- Camada com rios
+- Moldura
+
+Mescla os rios de acordo com o atributo
+
+### Mescla rodovias
+Parâmetros:
+- Camada com rodovias
+- Moldura
+
+Mescla as rodovias de acordo com o atributo
+
+## Auxiliar
+
+### Carregar Máscaras
+Aplica máscaras de simbologia a partir de um arquivo JSON
+
+### Mescla Linhas Pelo Ângulo
+Parâmetros:
+- Camada de linhas
+- Número máximo de iterações
+
+Mescla as linhas conectadas de acordo com o ângulo entre elas
+
+### Salvar Máscaras
+Salva máscaras de simbologia a partir de um arquivo JSON
+
+### Exporta estilos para arquivo QML
+
+
 
 # Uso por linha de comando
 
