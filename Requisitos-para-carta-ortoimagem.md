@@ -124,6 +124,7 @@ Longitude | center/longitude | Longitude, em graus decimais, da coordenada do ce
 Nome | nome | Ex: Rio Laranjaí. Em caso de MI sem nome podemos utilizar seu MI: "MI-2753-1", por exemplo
 Cabeçalho | cabecalho | Atributo opcional. Caminho do arquivo no formato qpt que é inserido na parte superior esquerda da carta. Verificar [exemplo](https://github.com/1cgeo/plugin_edicao/blob/master/map_generator/produtos/common/header.qpt)
 Créditos | projeto | Atributo opcional. Caminho do arquivo no formato qpt que é inserido na parte inferior esquerda da carta. Verificar [exemplo](https://github.com/1cgeo/plugin_edicao/blob/master/map_generator/produtos/common/creditsDSG.qpt)
+Direitos de reprodução | direitos_reproducao | Atributo opcional. Caminho do arquivo no formato qpt que é inserido na parte inferior esquerda da carta, abaixo dos créditos. Verificar [exemplo](https://github.com/1cgeo/plugin_edicao/blob/master/map_generator/produtos/common/reproductionRights.qpt)
 Acesso à informação | acesso_informacao | Atributo opcional. Caminho do arquivo no formato qpt que é inserido na parte inferior direita da carta. Verificar [exemplo](https://github.com/1cgeo/plugin_edicao/blob/master/map_generator/produtos/common/bdgexAcessInfo.qpt)
 Território internacional | territorio_internacional | Atributo opcional. Define se o produto engloba alguma área internacional. Valores possíveis: *true* ou *false*
 Acesso restrito | acesso_restrito | Atributo opcional. Define se o produto é de acesso restrito. Valores possíveis: *true* ou *false*
