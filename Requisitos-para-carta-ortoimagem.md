@@ -62,12 +62,12 @@ Unidade de conservação | llp_unidade_conservacao | Linha e Área | Unidades de
 
 Classe | Observação
 | ------ | ------ |
-edicao_texto_generico_p | Classe utilizada para inserir textos de forma manual. Possui diversos atributos que permite modificar as configurações de rótulo. Apresentado na carta principal ou na carta mini conforme o aributo *carta_simbolizacao*
-edicao_texto_generico_l | Classe utilizada para inserir textos de forma manual. Possui diversos atributos que permite modificar as configurações de rótulo. Apresentado na carta principal ou na carta mini conforme o aributo *carta_simbolizacao*
+edicao_texto_generico_p | Classe utilizada para inserir textos de forma manual. Possui diversos atributos que permitem modificar as configurações de rótulo. Apresentado na carta principal ou na carta mini conforme o atributo *carta_simbolizacao*
+edicao_texto_generico_l | Classe utilizada para inserir textos de forma manual. Possui diversos atributos que permitem modificar as configurações de rótulo. Apresentado na carta principal ou na carta mini conforme o atributo *carta_simbolizacao*
 constr_extracao_mineral_p | Não é apresentada na mini carta.
 constr_extracao_mineral_a | Não é apresentada na mini carta
-edicao_identificador_trecho_rod_p | Apresentado na carta principal ou na carta mini conforme o aributo *carta_simbolizacao*
-edicao_simb_torre_energia_p | Não é apresentada na mini carta
+edicao_identificador_trecho_rod_p | Classe auxiliar utilizada para representar o identificador de trecho rodoviário para rodovias federais e estaduais. Apresentado na carta principal ou na carta mini conforme o aributo *carta_simbolizacao*
+edicao_simb_torre_energia_p | Classe auxiliar utilizada para representar os simbolos de torre de energia em uma linha de energia. Não é apresentada na mini carta
 elemnat_elemento_hidrografico_p | Não é apresentada na mini carta
 elemnat_elemento_hidrografico_l | Não é apresentada na mini carta
 elemnat_elemento_hidrografico_a | Não é apresentada na mini carta
@@ -84,7 +84,7 @@ infra_pista_pouso_l | Não é apresentada na mini carta
 infra_pista_pouso_a | Não é apresentada na mini carta
 llp_aglomerado_rural_p | Rótulo é apresentado no carta principal e pode também ser apresentado na carta mini utilizando o atributo *rotular_carta_mini*
 llp_nome_local_p | Não é apresentada na mini carta
-edicao_simb_cota_mestra_l | Utilizado para posicionar manualmente os textos de cota mestra da curva de nível
+edicao_simb_cota_mestra_l | Utilizado para posicionar manualmente os textos de cota mestra da curva de nível caso necessário
 elemnat_curva_nivel_l | Não é apresentada na mini carta
 elemnat_trecho_drenagem_l | Rótulo é apresentado no carta principal e pode também ser apresentado na carta mini utilizando o atributo *rotular_carta_mini*. Simbologia é apresentada na carta principal e pode também ser apresentado na carta mini utilizando o atributo *simbolizar_carta_mini*.
 infra_via_deslocamento_l | Simbologia é apresentada na carta principal e pode também ser apresentado na carta mini utilizando o atributo *simbolizar_carta_mini*.
@@ -116,9 +116,9 @@ Para cada produto a ser exportado é necessário a descrição de suas proprieda
 
 Atributo | Atributo no JSON | Características / Exemplos
 | ------ | ------ | ------ |
-Índice de nomenclatura | inom | Ex: SF-22-Y-C-I-1
-Escala | escala | Atributo opcional. Quando o *inom* não é indicado, este atributo deve ser utilizado para indicar a escala do produto. Valores possíveis: 25000, 50000, 100000, 250000
-Centro da carta | center | Atributo opcional. Quando o *inom* não é indicado, este atributo deve ser utilizado para indicar a localização do produto. Possui dois atributos: longitude e latitude
+Índice de nomenclatura | inom | Ex: SF-22-Y-C-I-1. No caso de cartas Não-SCN esse atributo não é utilizado.
+Escala | escala | Quando o *inom* não é indicado, este atributo deve ser utilizado para indicar a escala do produto. Valores possíveis: 25000, 50000, 100000, 250000
+Centro da carta | center | Quando o *inom* não é indicado, este atributo deve ser utilizado para indicar a localização do centro do produto. Possui dois atributos: longitude e latitude
 Latitude | center/latitude | Latitude, em graus decimais, da coordenada do centro da carta. Ex: 1.5
 Longitude | center/longitude | Longitude, em graus decimais, da coordenada do centro da carta. Ex: -63.2
 Nome | nome | Ex: Rio Laranjaí. Em caso de MI sem nome podemos utilizar seu MI: "MI-2753-1", por exemplo
@@ -128,7 +128,7 @@ Direitos de reprodução | direitos_reproducao | Atributo opcional. Caminho do a
 Acesso à informação | acesso_informacao | Atributo opcional. Caminho do arquivo no formato qpt que é inserido na parte inferior direita da carta. Verificar [exemplo](https://github.com/1cgeo/plugin_edicao/blob/master/map_generator/produtos/common/bdgexAcessInfo.qpt)
 Território internacional | territorio_internacional | Atributo opcional. Define se o produto engloba alguma área internacional. Valores possíveis: *true* ou *false*
 Acesso restrito | acesso_restrito | Atributo opcional. Define se o produto é de acesso restrito. Valores possíveis: *true* ou *false*
-Classes complementares | classes_complementares | Atributo opcional. Lista com classes a serem mostradas na carta. As classes definidas aqui, junto com as classes obrigatórias, serão renderizadas na carta. Ex: ["elemnat_ponto_cotado_p","infra_pista_pouso_l"]
+Classes complementares | classes_complementares | Atributo opcional. Lista com classes opcionais a serem mostradas na carta. As classes definidas aqui, junto com as classes obrigatórias, serão renderizadas na carta. Ex: ["elemnat_ponto_cotado_p","infra_pista_pouso_l"]
 Imagens utilizadas | imagens | Lista com as imagens utilizadas. Possui atributos *caminho_imagem*, *caminho_estilo* e *epsg*
 Caminho da imagem | imagens/caminho_imagem | Caminho absoluto da imagem. Ex: E:\\carta_ortoimagem\\imagem.tiff
 Caminho do estilo | imagens/caminho_estilo | Atributo opcional que define o caminho para o estilo da imagem em QML. Ex: E:\\carta_ortoimagem\\estilo_imagem.qml
@@ -156,6 +156,10 @@ Datum Vertical | info_tecnica/datum_vertical | Ex: "Imbituba - Santa Catarina"
 Origem dos dados altimétricos | info_tecnica/origem_dados_altimetricos | Ex: "Cartas topográficas na escala 1:50.000"
 Dados de terceiros | info_tecnica/dados_terceiros | Dados de terceiros utilizados na construção do produto. Ex: ["Terras indígenas: FUNAI", "Unidades de conservação: IBAMA"]
 Observação sobre homologação | info_tecnica/observacao_homologacao | Atributo opcional. Define se a observação sobre os limites estarem sujeitos a homologação do órgão. Valores possíveis: *true* ou *false*. O valor padrão é *true*
+
+Produtos em Território Internacional podem ser totalmente fora do Brasil ou em cartas de fronteira onde dados internacionais são apresentados. Os quadros de Localização da Folha e Divisão Político-Administrativa, e os textos de região da folha e origem dos dados geoespaciais fornecidos por terceiros são alterados.
+
+Produtos de acesso restrito não possuem o QRCode para o BDGEx e apresentam em seu lugar a tarja de acesso restrito.
 
 
 # Exemplo de preenchimento do JSON:
