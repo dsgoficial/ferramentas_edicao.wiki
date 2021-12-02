@@ -57,6 +57,8 @@ Mescla as rodovias de acordo com o atributo *sigla*, desconsiderando rodovias se
 
 ## Auxiliar
 
+As rotinas do grupo auxiliar são rotinas utilizadas internamente no plugin de edição.
+
 ### Carregar Máscaras
 Aplica máscaras de simbologia a partir de um arquivo JSON
 
