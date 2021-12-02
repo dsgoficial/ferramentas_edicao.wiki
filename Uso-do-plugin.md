@@ -4,15 +4,15 @@ O plugin de edição possui uma interface bastante simples, similar à mostrada 
 
 ![img da interface](https://raw.githubusercontent.com/wiki/1cgeo/plugin_edicao/img/interface.png)
 
-Na caixa *Selecione o tipo de produto*, o usuário poderá escolher dentre duas opções, Carta Ortoimagem ou Carta Topográfica
+Na caixa *Selecione o tipo de produto*, o usuário poderá escolher dentre duas opções, Carta Ortoimagem ou Carta Topográfica.
 
 No campo *Selecione os arquivos de configuração dos produtos*, o usuário deverá selecionar um ou múltiplos arquivos no formato JSON, devidamente configurados de acordo com as seções [Requisitos para carta ortoimagem](https://github.com/1cgeo/plugin_edicao/wiki/Requisitos-para-carta-ortoimagem) e [Requisitos para carta topográfica](https://github.com/1cgeo/plugin_edicao/wiki/Requisitos-para-carta-topografica). Cada arquivo JSON é interpretado pelo plugin como um novo produto a ser exportado.
 
 No terceiro campo, *Selecione a pasta para exportação dos arquivos*, o usuário deverá indicar a pasta na qual os arquivos exportados serão salvos.
 
-O último campo, *Configurações de exportação*, definirá os formatos de arquivos gerados no processo de exportação. Por default, o plugin sempre exportará um arquivo no formato pdf. Caso a opção *Exportar Geotiff* seja selecionada, o plugin exportará um arquivo PDF e um arquivo Geotiff.
+O último campo, *Configurações de exportação*, definirá os formatos de arquivos gerados no processo de exportação. Por padrão, o plugin sempre exportará um arquivo no formato pdf. Caso a opção *Exportar Geotiff* seja selecionada, o plugin exportará um arquivo PDF e um arquivo Geotiff.
 
-O arquivo Geotiff por padrão possui EPSG:4674, compressão JPEG e interpretação YCbCr.
+O arquivo Geotiff por padrão possui EPSG:4674, compressão JPEG e interpretação YCbCr, já podendo ser carregado no BDGEx diretamente.
 
 # *Processing*
 
@@ -22,15 +22,16 @@ O *plugin* conta com ferramenta disponibilizada como *processing*, que pode ser 
 
 ### Configurar para o preparo de edição
 Parâmetros:
-- Tipo da carta (Carta Ortoimagem ou Carta Topográfica)
-- Modo (Carta Principal ou Carta Mini)
+- Tipo da carta: Carta Ortoimagem ou Carta Topográfica
+- Modo: Carta Principal ou Carta Mini
+- Grupo: Opcional, se for definido aplica as configurações somente no grupo de camadas escolhido
 
 Baseado no tipo e no modo escolhido, o algoritmo remove as camadas não previstas, ordena camadas e aplica os estilos. Se for escolhida uma moldura, 
 
 ### Prepara carta ortoimagem
 Parâmetros:
 - Camadas
-- Escala
+- Denominador da escala (ex. 50000)
 - Moldura (opcional)
 
 Este processing realiza as seguintes ações de modo a automatizar o processo de edição de carta ortoimagem:
@@ -40,6 +41,25 @@ Este processing realiza as seguintes ações de modo a automatizar o processo de
 - Criação do edicao_simb_torre_energia_p
 - Criação do edicao_identificador_trecho_rod_p
 
+### Mescla rios
+Parâmetros:
+- Camada com rios
+- Moldura
+
+Mescla os rios de acordo com os atributos *nome* e *tipo*, desconsiderando rios sem nome, e depois recorta os rios com a moldura. O resultado é retornado em outra camada e é utilizado como referência para auxiliar no processo de edição.
+
+### Mescla rodovias
+Parâmetros:
+- Camada com rodovias
+- Moldura
+
+Mescla as rodovias de acordo com o atributo *sigla*, desconsiderando rodovias sem sigla, e depois recorta as rodovias com a moldura. O resultado é retornado em outra camada e é utilizado como referência para auxiliar no processo de edição.
+
+## Auxiliar
+
+### Carregar Máscaras
+Aplica máscaras de simbologia a partir de um arquivo JSON
+
 ### Definir cota mais alta por moldura
 Parâmetros:
 - Camada com ponto cotado
@@ -47,25 +67,7 @@ Parâmetros:
 - Campo indicando atributo de cota mais alta
 - Moldura
 
-
-### Mescla rios
-Parâmetros:
-- Camada com rios
-- Moldura
-
-Mescla os rios de acordo com o atributo
-
-### Mescla rodovias
-Parâmetros:
-- Camada com rodovias
-- Moldura
-
-Mescla as rodovias de acordo com o atributo
-
-## Auxiliar
-
-### Carregar Máscaras
-Aplica máscaras de simbologia a partir de um arquivo JSON
+Atualiza o campo de cota mais alta
 
 ### Mescla Linhas Pelo Ângulo
 Parâmetros:
@@ -78,8 +80,7 @@ Mescla as linhas conectadas de acordo com o ângulo entre elas
 Salva máscaras de simbologia a partir de um arquivo JSON
 
 ### Exporta estilos para arquivo QML
-
-
+Exporta estilos das camadas para o formato QML
 
 # Uso por linha de comando
 
