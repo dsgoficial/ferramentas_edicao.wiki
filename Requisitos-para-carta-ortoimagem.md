@@ -149,11 +149,12 @@ Nome de sensor | sensores/nome | Ex: Worldview-2, Worldview-3, Sentinel 2, CBERS
 Resolução geométrica | sensores/resolucao | Ex: 0,50 m
 Bandas utilizadas | sensores/bandas | Composição de bandas utilizada. Ex: 5-3-2
 Nível do produto | sensores/nivel_produto | Ex: Standard, WPM-L4
-Informações técnicas do produto | info_tecnica | Informações técnicas sobre o produto.Possui atributos *pec_planimetrico*, *pec_altimetrico*, *datum_vertical*, *origem_dados_altimetricos*
+Informações técnicas do produto | info_tecnica | Informações técnicas sobre o produto.Possui atributos *pec_planimetrico*, *pec_altimetrico*, *datum_vertical*, *origem_dados_altimetricos*, *especificacao_representacao*
 PEC Planimétrico | info_tecnica/pec_planimetrico | Ex: "A"
 PEC Altimétrico | info_tecnica/pec_altimetrico | Ex: "A"
 Datum Vertical | info_tecnica/datum_vertical | Ex: "Imbituba - Santa Catarina"
 Origem dos dados altimétricos | info_tecnica/origem_dados_altimetricos | Ex: "Cartas topográficas na escala 1:50.000"
+Especificação de representação | especificacao_representacao | Atributo opcional. Define a especificação que foi seguida para a representação dos dados geoespaciais. Valor padrão: ET-RDG versão preliminar
 Dados de terceiros | info_tecnica/dados_terceiros | Dados de terceiros utilizados na construção do produto. Ex: ["Terras indígenas: FUNAI", "Unidades de conservação: IBAMA"]
 Observação sobre homologação | info_tecnica/observacao_homologacao | Atributo opcional. Define se a observação sobre os limites estarem sujeitos a homologação do órgão. Valores possíveis: *true* ou *false*. O valor padrão é *true*
 
