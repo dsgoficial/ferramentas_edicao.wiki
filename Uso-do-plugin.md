@@ -14,6 +14,10 @@ O último campo, *Configurações de exportação*, definirá os formatos de arq
 
 O arquivo Geotiff por padrão possui EPSG:4674, compressão JPEG e interpretação YCbCr, já podendo ser carregado no BDGEx diretamente.
 
+# Ferramentas
+
+Em desenvolvimento.
+
 # *Processing*
 
 O *plugin* conta com ferramenta disponibilizada como *processing*, que pode ser acessada através da aba da **Caixa de Ferramentas de processamento** no QGIS, dentro da qual tem-se 2 opções: **Edição**, onde se encontram as ferramentas principais e **Auxiliar**.
