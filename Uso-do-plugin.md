@@ -55,8 +55,9 @@ Parâmetros:
 - Tipo da carta: Carta Ortoimagem ou Carta Topográfica
 - Modo: Carta Principal ou Carta Mini
 - Grupo: Opcional, se for definido aplica as configurações somente no grupo de camadas escolhido
+- Escala: Escala de edição.
 
-Baseado no tipo e no modo escolhido, o algoritmo remove as camadas não previstas, ordena camadas e aplica os estilos. Se for escolhida uma moldura, 
+Baseado no tipo e no modo escolhido, o algoritmo remove as camadas não previstas, ordena camadas, aplica os estilos, e fixa a renderização das camadas na escala de edição. 
 
 ### Prepara carta ortoimagem
 Parâmetros:
