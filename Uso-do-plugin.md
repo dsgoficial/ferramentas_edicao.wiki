@@ -71,6 +71,12 @@ Parâmetros:
 
 Mescla as rodovias de acordo com o atributo *sigla*, desconsiderando rodovias sem sigla, e depois recorta as rodovias com a moldura. O resultado é retornado em outra camada e é utilizado como referência para auxiliar no processo de edição.
 
+### Gera Vetor de Grade
+Parâmetros:
+- Camada de moldura
+- Escala
+
+É gerada uma camada de linha, com as linhas espaçadas em 4cm (baseada na escala escolhida) na extensão da camada de moldura (ou das feições selecionadas). A camada gerada é baseada no UTM calculado a partir do centro das feições da moldura, então se a moldura for localizada em mais de um fuso, selecionar apenas as feições que ocupam um mesmo fuso, do contrário, será considerado apenas o fuso do centro. 
 ## Auxiliar
 
 As rotinas do grupo auxiliar são rotinas utilizadas internamente no plugin de edição.
