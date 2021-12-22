@@ -15,8 +15,34 @@ O último campo, *Configurações de exportação*, definirá os formatos de arq
 O arquivo Geotiff por padrão possui EPSG:4674, compressão JPEG e interpretação YCbCr, já podendo ser carregado no BDGEx diretamente.
 
 # Ferramentas
+As ferramentas disponíveis podem ser visualizadas na imagem a seguir. Note que, para algumas dessas ferramentas, é necessário alterar o seletor do tipo de carta (Carta ou Carta mini) e/ou o seletor de escala (1:25000, 1:50000, 1:100000 ou 1:250000).
+![imagem das ferramentas](https://raw.githubusercontent.com/wiki/1cgeo/plugin_edicao/img/ferramentas.png)
 
-Em desenvolvimento.
+### Botão: Alternar visibilidade
+Cicla o atributo "visível" da camada selecionada no seguinte sentido: 9999 -> 1 -> 2 -> 1
+
+###  Botão: Alternar justificativa
+Cicla o atributo "justificativa_txt" da camada selecionada no seguinte sentido: 9999 -> 1 -> 2 -> 3 -> 1
+
+###  Botão: Alternar rótulo
+Cicla os atributos "label_x" e "label_y" das feições selecionadas no seguinte sentido: Topo Direito -> Topo Esquerdo -> Inferior Direito -> Inferior Esquerdo -> Topo -> Direita -> Esquerda -> Inferior. Os valores de "label_x" e "label_y" são calculados de acordo com a escala do produto, que é definido no seletor de escala.
+
+###  Botão: Copiar Texto Genérico
+Copia uma feição ponto ou linha selecionada da camada ativa para a classe edicao_texto_generico_p ou edicao_texto_generico_l. O atributo "nome" da feição não pode ser nulo. O seletor do tipo de carta (Carta ou Carta mini) é utilizado.
+
+###  Botão: Símbolo Idt.Tr.Rod.
+Ferramenta de aquisição que procura a via de deslocamento mais próxima (na camada infra_via_deslocamento_l) do click do mouse. No click, a ferramenta cria um ponto na camada edicao_identificador_trecho_rod_p com informações da via de deslocamento mais próxima.
+Caso a via de deslocamento mais próxima possua múltiplas siglas (ex: RS-142;BR-090), uma caixa de seleção será aberta para escolher qual sigla será utilizada para nomear o ponto.
+
+###  Botão: Símbolo Vegetação
+Ferramenta de aquisição que insere um ponto na camada edicao_simb_vegetacao_p com informações da feição de vegetação (da camada cobter_vegetacao_a) na posição do click.
+
+###  Botão: Rótulo Lago
+Ferramenta de aquisição que insere um ponto na camada edicao_texto_generico_p com informações da feição de massa d'água (da camada cobter_massa_dagua_a) na posição do click. Utiliza informações dos seletores de escala e do tipo de carta.
+
+###  Botão: Rótulo Rio
+Ferramenta de aquisição que insere uma linha na camada edicao_texto_generico_l com informações da feição de hidrografia (da camada elemnat_trecho_drenagem_l) mais próxima da posição do click. A feição gerada é criada em uma posição próxima do click, em distância calculada a partir da escala do produto. Utiliza informações dos seletores de escala e do tipo de carta.
+
 
 # *Processing*
 
