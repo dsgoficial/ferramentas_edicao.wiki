@@ -34,7 +34,7 @@ PEC Planimétrico | info_tecnica/pec_planimetrico | Ex: "A"
 PEC Altimétrico | info_tecnica/pec_altimetrico | Ex: "A"
 Datum Vertical | info_tecnica/datum_vertical | Ex: "Imbituba - Santa Catarina"
 Origem dos dados altimétricos | info_tecnica/origem_dados_altimetricos | Ex: "Cartas topográficas na escala 1:50.000"
-Especificação de representação | especificacao_representacao | Atributo opcional. Define a especificação que foi seguida para a representação dos dados geoespaciais. Valor padrão: ET-RDG versão preliminar
+Especificação de representação | info_tecnica/especificacao_representacao | Atributo opcional. Define a especificação que foi seguida para a representação dos dados geoespaciais. Valor padrão: ET-RDG versão preliminar
 Dados de terceiros | info_tecnica/dados_terceiros | Dados de terceiros utilizados na construção do produto. Ex: ["Terras indígenas: FUNAI", "Unidades de conservação: IBAMA"]
 Observação sobre homologação | info_tecnica/observacao_homologacao | Atributo opcional. Define se a observação sobre os limites estarem sujeitos a homologação do órgão. Valores possíveis: *true* ou *false*. O valor padrão é *true*
 
