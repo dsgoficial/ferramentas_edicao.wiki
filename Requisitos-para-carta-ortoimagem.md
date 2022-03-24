@@ -133,6 +133,7 @@ Imagens utilizadas | imagens | Lista com as imagens utilizadas. Possui atributos
 Caminho da imagem | imagens/caminho_imagem | Caminho absoluto da imagem. Ex: E:\\carta_ortoimagem\\imagem.tiff
 Caminho do estilo | imagens/caminho_estilo | Atributo opcional que define o caminho para o estilo da imagem em QML. Ex: E:\\carta_ortoimagem\\estilo_imagem.qml
 EPSG da imagem | imagens/epsg | Número que define o EPSG. Ex: 4326
+DPI de exportação | dpi | Opcional. Define a resolução da exportação do pdf e geotiff. Valor padrão: 400 DPI
 Conexão do banco de dados | banco | Definição da conexão com banco de dados. Possui atributos *servidor*, *porta*, *nome*
 Servidor | banco/servidor | Servidor no formato de texto. Ex: "99.125.798.86"
 Porta | banco/porta | Porta no formato de texto. Ex: "5432"
