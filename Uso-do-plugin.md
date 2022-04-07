@@ -132,7 +132,3 @@ Salva máscaras de simbologia a partir de um arquivo JSON
 
 ### Exporta estilos para arquivo QML
 Exporta estilos das camadas para o formato QML
-
-# Uso por linha de comando
-
-Em desenvolvimento.
