@@ -158,6 +158,10 @@ Origem dos dados altimétricos | info_tecnica/origem_dados_altimetricos | Ex: "C
 Especificação de representação | info_tecnica/especificacao_representacao | Atributo opcional. Define a especificação que foi seguida para a representação dos dados geoespaciais. Valor padrão: ET-RDG versão preliminar
 Dados de terceiros | info_tecnica/dados_terceiros | Dados de terceiros utilizados na construção do produto. Ex: ["Terras indígenas: FUNAI", "Unidades de conservação: IBAMA"]
 Observação sobre homologação | info_tecnica/observacao_homologacao | Atributo opcional. Define se a observação sobre os limites estarem sujeitos a homologação do órgão. Valores possíveis: *true* ou *false*. O valor padrão é *true*
+Indica curva auxiliar | info_tecnica/curva_auxiliar| Atributo opcional. Adiciona na informação técnica informação sobre a equidistância da curva auxiliar. Valores possíveis: *true* ou *false*. O valor padrão é *false*
+Equidistância mestra | info_tecnica/equidistancia_mestra | Atributo opcional. Substitui o valor padrão de equidistância da curva mestra para o valor especificado.
+Equidistância normal | info_tecnica/equidistancia_normal | Atributo opcional. Substitui o valor padrão de equidistância da curva normal para o valor especificado.
+Equidistância auxiliar | info_tecnica/equidistancia_auxiliar | Atributo opcional. Substitui o valor padrão de equidistância da curva auxiliar para o valor especificado.
 
 Produtos em Território Internacional podem ser totalmente fora do Brasil ou em cartas de fronteira onde dados internacionais são apresentados. Os quadros de Localização da Folha e Divisão Político-Administrativa, e os textos de região da folha e origem dos dados geoespaciais fornecidos por terceiros são alterados.
 
