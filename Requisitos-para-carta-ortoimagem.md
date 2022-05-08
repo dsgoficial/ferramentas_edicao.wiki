@@ -159,7 +159,7 @@ Especificação de representação | info_tecnica/especificacao_representacao | 
 Dados de terceiros | info_tecnica/dados_terceiros | Dados de terceiros utilizados na construção do produto. Ex: ["Terras indígenas: FUNAI", "Unidades de conservação: IBAMA"]
 Observação sobre homologação | info_tecnica/observacao_homologacao | Atributo opcional. Define se a observação sobre os limites estarem sujeitos a homologação do órgão. Valores possíveis: *true* ou *false*. O valor padrão é *true*
 Indica curva auxiliar | info_tecnica/curva_auxiliar| Atributo opcional. Adiciona na informação técnica informação sobre a equidistância da curva auxiliar. Valores possíveis: *true* ou *false*. O valor padrão é *false*
-Equidistância| info_tecnica/equidistancia | Atributo opcional. Substitui o valor padrão de equidistância da curva para o valor especificado. Os valores padrão são 10 para 1:25.000, 20 para 1:50.000, 40 para 1:100.000, 100 para 1:250.000.
+Equidistância| info_tecnica/equidistancia_personalizada | Atributo opcional. Substitui o valor padrão de equidistância da curva para o valor especificado. Os valores padrão são 10 para 1:25.000, 20 para 1:50.000, 40 para 1:100.000, 100 para 1:250.000.
 
 Produtos em Território Internacional podem ser totalmente fora do Brasil ou em cartas de fronteira onde dados internacionais são apresentados. Os quadros de Localização da Folha e Divisão Político-Administrativa, e os textos de região da folha e origem dos dados geoespaciais fornecidos por terceiros são alterados.
 
