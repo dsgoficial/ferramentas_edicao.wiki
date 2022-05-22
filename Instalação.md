@@ -1,5 +1,5 @@
 ## Requisitos
-- QGIS: Versão 3.22
+- QGIS: Versão 3.24
 - Instalação da fonte [Noto Sans Condensed Light](https://github.com/googlefonts/noto-fonts/blob/main/hinted/ttf/NotoSans/NotoSans-CondensedLight.ttf)
 - Instalação da fonte [Noto Sans Condensed Light Italic](https://github.com/googlefonts/noto-fonts/blob/main/hinted/ttf/NotoSans/NotoSans-CondensedLightItalic.ttf)
 
