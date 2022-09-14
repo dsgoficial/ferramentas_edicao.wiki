@@ -116,6 +116,7 @@ Para cada produto a ser exportado é necessário a descrição de suas proprieda
 
 Atributo | Atributo no JSON | Características / Exemplos
 | ------ | ------ | ------ |
+Tipo de produto | tipo_produto | Preencher com "Carta Ortoimagem".
 Índice de nomenclatura | inom | Ex: SF-22-Y-C-I-1. No caso de cartas Não-SCN esse atributo não é utilizado.
 Escala | escala | Quando o *inom* não é indicado, este atributo deve ser utilizado para indicar a escala do produto. Valores possíveis: 25000, 50000, 100000, 250000
 Centro da carta | center | Quando o *inom* não é indicado, este atributo deve ser utilizado para indicar a localização do centro do produto. Possui dois atributos: longitude e latitude
