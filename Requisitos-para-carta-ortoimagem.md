@@ -38,10 +38,10 @@ Trecho de energia | infra_elemento_energia | Linha | Somente linhas de transmiss
 Corredeiras e queda d’água | elemnat_elemento_hidrografico | Ponto | Somente com nome
 Terreno sujeito inundação | elemnat_terreno_sujeito_inundacao | Área | Conforme regras para carta topográfica
 Extração mineral | constr_extracao_mineral | Ponto ou Área | Indicar com ponto ou área conforme regras para carta topográfica
-Limites legais | llp_limite_legal | Linha | Limites internacionais e estaduais.
-Área pública militar | llp_area_pub_militar | Linha e Área | Limites de área militar (campos de instrução)
-Terra indígena | llp_terra_indigena | Linha e Área | Terra indígena conforme insumos oficiais (FUNAI)
-Unidade de conservação | llp_unidade_conservacao | Linha e Área | Unidades de produção integral e unidades de uso sustentável conforme insumos oficiais
+Limites legais | llp_unidade_federacao edicao_limite_legal | Linha e Área | Limites internacionais e estaduais.
+Área pública militar | llp_area_pub_militar edicao_area_pub_militar | Linha e Área | Limites de área militar (campos de instrução)
+Terra indígena | llp_terra_indigena edicao_terra_indigena | Linha e Área | Terra indígena conforme insumos oficiais (FUNAI)
+Unidade de conservação | llp_unidade_conservacao edicao_unidade_conservacao | Linha e Área | Unidades de produção integral e unidades de uso sustentável conforme insumos oficiais
 
 ## Utilização da EDGV 3.0 Orto
 
