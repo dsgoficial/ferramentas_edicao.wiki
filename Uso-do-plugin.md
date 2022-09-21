@@ -43,6 +43,12 @@ Ferramenta de aquisição que insere um ponto na camada edicao_texto_generico_p 
 ###  Botão: Rótulo Rio
 Ferramenta de aquisição que insere uma linha na camada edicao_texto_generico_l com informações da feição de hidrografia (da camada elemnat_trecho_drenagem_l) mais próxima da posição do click. A feição gerada é criada em uma posição próxima do click, em distância calculada a partir da escala do produto. Utiliza informações dos seletores de escala, do tipo de carta e do tipo de produto.
 
+### Botão: Rótulo Fronteira
+Ferramenta de adição de rótulos utilizando a camada edicao_limite_legal_l com informações da feição. O rótulo é gerado com o nome dos países paralelos a linha limite, e o usuário deve clicar em cada lado da linha de fronteira, e dessa forma aparecerão os rótulos dos países.
+
+### Botão: Sentido Corrente
+Ferramenta de edição de simbologia utilizando a camada edicao_direcao_corrente_p. O usuário indicará com o primeiro clique a origem e no segundo clique o sentido da corrente.
+
 
 # *Processing*
 
