@@ -130,9 +130,12 @@ Território internacional | territorio_internacional | Atributo opcional. Define
 Acesso restrito | acesso_restrito | Atributo opcional. Define se o produto é de acesso restrito. Valores possíveis: *true* ou *false*
 Classes complementares | classes_complementares | Atributo opcional. Lista com classes opcionais a serem mostradas na carta. As classes definidas aqui, junto com as classes obrigatórias, serão renderizadas na carta. Ex: ["elemnat_ponto_cotado_p","infra_pista_pouso_l"]
 Imagens utilizadas | imagens | Lista com as imagens utilizadas. Possui atributos *caminho_imagem*, *caminho_estilo* e *epsg*
-Caminho da imagem | imagens/caminho_imagem | Caminho absoluto da imagem. Ex: E:\\carta_ortoimagem\\imagem.tiff
+Caminho da imagem | imagens/caminho_imagem | Caminho absoluto da imagem. Ex: E:\\carta_ortoimagem\\imagem.tif
 Caminho do estilo | imagens/caminho_estilo | Atributo opcional que define o caminho para o estilo da imagem em QML. Ex: E:\\carta_ortoimagem\\estilo_imagem.qml
 EPSG da imagem | imagens/epsg | Número que define o EPSG. Ex: 4326
+MDE  para o Diagrama de elevação | mde_diagrama_elevacao| Possui atributos caminho_mde e epsg
+Caminho da MDE| imagens/caminho_mde | Caminho absoluto do MDE. Ex: E:\\carta_ortoimagem\\mde.tif
+EPSG do MDE| mde_diagrama_elevacao/epsg | Número que define o EPSG. Ex: 4326
 DPI de exportação | dpi | Opcional. Define a resolução da exportação do pdf e geotiff. Valor padrão: 400 DPI
 Conexão do banco de dados | banco | Definição da conexão com banco de dados. Possui atributos *servidor*, *porta*, *nome*
 Servidor | banco/servidor | Servidor no formato de texto. Ex: "99.125.798.86"
