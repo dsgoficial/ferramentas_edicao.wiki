@@ -29,7 +29,6 @@ Pontos cotados | elemnat_ponto_cotado | Ponto | Pontos cotados conforme regras p
 Aglomerados rurais | llp_aglomerado_rural | Ponto | Conforme regras para carta topográfica
 Nomes locais | llp_nome_local | Ponto | Conforme regras para carta topográfica
 Serra, Morro, praia, etc | elemnat_toponimo_fisiografico_natural | Ponto e Linha | Somente com nome
-Obstáculo vertical | infra_obstaculo_vertical_p | Ponto | Conforme regras para carta topográfica
 Ilhas | elemnat_ilha | Ponto e Área | Somente com nome
 Pistas de Pouso e Helipontos | infra_pista_pouso | Ponto | Indicar no centro da pista de pouso
 Atracadouro/Terminal | infra_elemento_infraestrutura | Ponto | Indicar com um único ponto
