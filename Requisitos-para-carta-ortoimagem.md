@@ -168,6 +168,8 @@ Produtos em Território Internacional podem ser totalmente fora do Brasil ou em 
 
 Produtos de acesso restrito não possuem o QRCode para o BDGEx e apresentam em seu lugar a tarja de acesso restrito.
 
+Para a articulação da imagem, os polígonos devem ser criados na cada edicao_articulacao_imagem_a da EDGV 3.0 Orto.
+
 
 # Exemplo de preenchimento do JSON:
 
