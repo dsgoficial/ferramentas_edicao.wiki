@@ -168,7 +168,7 @@ Produtos em Território Internacional podem ser totalmente fora do Brasil ou em 
 
 Produtos de acesso restrito não possuem o QRCode para o BDGEx e apresentam em seu lugar a tarja de acesso restrito.
 
-Para a articulação da imagem, os polígonos devem ser criados na cada edicao_articulacao_imagem_a da EDGV 3.0 Orto.
+Para a articulação da imagem, os polígonos devem ser criados na cada edicao_articulacao_imagem_a da EDGV 3.0 Orto. A camada possui informação de nome_sensor, nome_abrev_sensor e data. O nome_abrev_sensor e a data (no formato MM/AAAA) são apresentados no diagrama.
 
 
 # Exemplo de preenchimento do JSON:
