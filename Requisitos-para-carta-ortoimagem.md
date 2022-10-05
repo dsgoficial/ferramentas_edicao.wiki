@@ -175,6 +175,7 @@ Para a articulação da imagem, os polígonos devem ser criados na cada edicao_a
 
 ```json
 {
+    "tipo_produto": "Carta Ortoimagem",
     "inom": "SF-22-Y-C-I-1-NE",
     "nome": "MI-2753-1-NE",
     "imagens": [
@@ -262,6 +263,7 @@ Para a articulação da imagem, os polígonos devem ser criados na cada edicao_a
 
 ```json
 {
+    "tipo_produto": "Carta Ortoimagem",
     "inom": "SF-22-Y-C-I-1-NE",
     "nome": "MI-2753-1-NE",
     "imagens": [
