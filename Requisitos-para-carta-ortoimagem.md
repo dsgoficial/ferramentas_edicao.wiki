@@ -134,7 +134,7 @@ Caminho da imagem | imagens/caminho_imagem | Caminho absoluto da imagem. Ex: E:\
 Caminho do estilo | imagens/caminho_estilo | Atributo opcional que define o caminho para o estilo da imagem em QML. Ex: E:\\carta_ortoimagem\\estilo_imagem.qml
 EPSG da imagem | imagens/epsg | Número que define o EPSG. Ex: 4326
 MDE  para o Diagrama de elevação | mde_diagrama_elevacao| Possui atributos caminho_mde e epsg
-Caminho da MDE| imagens/caminho_mde | Caminho absoluto do MDE. Ex: E:\\carta_ortoimagem\\mde.tif
+Caminho da MDE| mde_diagrama_elevacao/caminho_mde | Caminho absoluto do MDE. Ex: E:\\carta_ortoimagem\\mde.tif
 EPSG do MDE| mde_diagrama_elevacao/epsg | Número que define o EPSG. Ex: 4326
 DPI de exportação | dpi | Opcional. Define a resolução da exportação do pdf e geotiff. Valor padrão: 400 DPI
 Conexão do banco de dados | banco | Definição da conexão com banco de dados. Possui atributos *servidor*, *porta*, *nome*
