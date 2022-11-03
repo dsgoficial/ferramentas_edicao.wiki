@@ -4,6 +4,7 @@
 1. Não existe nenhum conjunto de fontes Noto Sans já instalados na máquina: nesse caso, basta instalar o pacote presente no link a seguir;
 2. Já existe um conjunto de fontes Noto Sans instalados: deve-se desinstalar a versão e baixar a versão correta do link abaixo.
 - Pacote de Fontes Noto Sans (12 fontes): [Noto Sans Fonts.zip](https://github.com/dsgoficial/ferramentas_edicao/files/9929628/Noto_Sans_Fonts.zip)
+3. A versão correta consiste em 2.000;GOOG;noto-source:20170915:90ef993387c0; ttfautohint (v1.7) em todas as fontes, exceto em 2.008 para a Noto Sans Condensed Light e Noto Sans Condensed Light Italic.
 
 ## Instalação via GitHub
 1- Baixar o arquivo .zip do repositório  
