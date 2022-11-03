@@ -1,7 +1,9 @@
 ## Requisitos
 - QGIS: Versão 3.24 - **Linguagem deve ser American English**
-- Instalação da fonte [Noto Sans Condensed Light](https://github.com/googlefonts/noto-fonts/blob/main/hinted/ttf/NotoSans/NotoSans-CondensedLight.ttf)
-- Instalação da fonte [Noto Sans Condensed Light Italic](https://github.com/googlefonts/noto-fonts/blob/main/hinted/ttf/NotoSans/NotoSans-CondensedLightItalic.ttf)
+- É necessário a instalação de um pacote correto de Fontes de Texto, ocorrendo dois casos:
+1. Não existe nenhum conjunto de fontes Noto Sans já instalados na máquina: nesse caso, basta instalar o pacote presente no link a seguir;
+2. Já existe um conjunto de fontes Noto Sans instalados: deve-se desinstalar a versão e baixar a versão correta do link abaixo.
+- Pacote de Fontes Noto Sans (12 fontes): [Noto Sans Fonts.zip](https://github.com/dsgoficial/ferramentas_edicao/files/9929628/Noto_Sans_Fonts.zip)
 
 ## Instalação via GitHub
 1- Baixar o arquivo .zip do repositório  
